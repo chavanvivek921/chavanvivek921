@@ -39,8 +39,8 @@ I’m interested in connecting React interfaces to Java and Spring Boot services
 <details>
 <summary><b>Education</b></summary>
 
-| Degree | Institution | Years | CGPA |
-| --- | --- | --- | ---: |
+| Degree | Institution | Years | 
+| --- | --- | --- | 
 | Master of Computer Applications | Sinhgad Institute of Business Administration and Research | 2021–2023 | 
 | Bachelor’s degree in Computer Science | Punyashlok Ahilyadevi Holkar Solapur University | 2018–2021 | 
 
