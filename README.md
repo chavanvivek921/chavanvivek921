@@ -1,6 +1,6 @@
 ![Vivek Chavan | Data Science · Analytics · Business Intelligence](./profile.svg)
 
-<p align="center"><b>Open to Data Analyst and Data Scientist roles</b> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vivek-chavan45/">Connect on LinkedIn ↗</a></p>
+<p align="center"><b>Open to Data Analyst and Data Scientist roles</b> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vivek-chavan45/">Connect on LinkedIn ↗</a> &nbsp; &middot; &nbsp; <a href="mailto:chavanvivek921@gmail.com">chavanvivek921@gmail.com</a></p>
 
 When sales change, I want to know which products or regions explain the shift and whether the pattern is likely to last. I use **SQL and Python** to investigate those questions, **Power BI and Tableau** to show the findings, and **statistical models** to test predictions.
 
