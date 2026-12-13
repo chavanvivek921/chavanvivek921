@@ -2,6 +2,8 @@
 
 <p align="center"><b>Open to Data Analyst and Data Scientist roles</b> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vivek-chavan45/">Connect on LinkedIn ↗</a> &nbsp; &middot; &nbsp; <a href="mailto:chavanvivek921@gmail.com">chavanvivek921@gmail.com</a></p>
 
+I’m the **Founder & CEO of [Codovate Technologies](https://www.codovate.in/founder.html)**. I founded Codovate in June 2026 to help students find internships, fresher jobs and competitions and track their applications.
+
 When sales change, I want to know which products or regions explain the shift and whether the pattern is likely to last. I use **SQL and Python** to investigate those questions, **Power BI and Tableau** to show the findings, and **statistical models** to test predictions.
 
 ## Skills
