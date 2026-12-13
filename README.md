@@ -34,15 +34,15 @@ I’m interested in connecting React interfaces to Java and Spring Boot services
 - **Assistant Professor, MCA** · SVERI’s College of Engineering, Pandharpur · July 2025 – present
 - **Committee Member** · ACIC-SVERI Pandharpur ARISE Foundation  
   I help shortlist candidates, match interns with mentors and schedule interviews for the Community Innovation Internship Program, including its research and marketing tracks.
-- **Student Computer Applications** · Wipro Infrastructure Management School (WIMS), Wipro · October 2022 – April 2024
+- **Windows server administrator** · Wipro Infrastructure Management School (WIMS), Wipro · October 2022 – April 2024
 
 <details>
 <summary><b>Education</b></summary>
 
 | Degree | Institution | Years | CGPA |
 | --- | --- | --- | ---: |
-| Master of Computer Applications | Sinhgad Institute of Business Administration and Research | 2021–2023 | 7.76 |
-| Bachelor’s degree in Computer Science | Punyashlok Ahilyadevi Holkar Solapur University | 2018–2021 | 9.58 |
+| Master of Computer Applications | Sinhgad Institute of Business Administration and Research | 2021–2023 | 
+| Bachelor’s degree in Computer Science | Punyashlok Ahilyadevi Holkar Solapur University | 2018–2021 | 
 
 </details>
 
